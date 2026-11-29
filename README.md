@@ -1,2 +1,2 @@
 
-## [Song Guesser](laerositus.github.io/music-quiz)
+## [Song Guesser](https://laerositus.github.io/music-quiz)
